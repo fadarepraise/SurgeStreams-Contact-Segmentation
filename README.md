@@ -69,3 +69,9 @@ I intend to continue developing my skills in data analytics, SQL, Python, Power 
 Data Analytics Graduate | Information Security Management Graduate
 
 GitHub: https://github.com/Olamideza
+
+## Dashboard Preview
+
+## Dashboard Preview
+
+![SurgeStreams Power BI Dashboard](Screenshot%202026-12-19%20183917.png)

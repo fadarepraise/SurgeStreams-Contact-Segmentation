@@ -76,4 +76,6 @@ GitHub: https://github.com/Olamideza
 
 ## Dashboard Preview
 
-![SurgeStreams Power BI Dashboard](./Screenshot%202026-12-19%20183917.png)
+## Dashboard Preview
+
+![SurgeStreams Power BI Dashboard](SurgeStreams_Dashboard.png)
